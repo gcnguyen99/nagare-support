@@ -1,0 +1,19 @@
+:root { --bg: #140F0E; --card: #211816; --line: #4A2A22; --text: #EDE6E0; --soft: #A8A09A; --accent: #E8B04A; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text);
+  font: 17px/1.6 -apple-system, "SF Pro Text", system-ui, sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 40px 16px 64px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 24px; }
+h1, h2 { font-family: "New York", ui-serif, Georgia, serif; font-weight: 600; }
+h1 { font-size: 2rem; margin: 0 0 16px; color: var(--accent); }
+h2 { font-size: 1.25rem; margin: 28px 0 8px; }
+a { color: var(--accent); text-underline-offset: 4px; }
+nav { margin-bottom: 20px; font-weight: 600; }
+nav a { margin-right: 16px; }
+.small { color: var(--soft); font-size: 0.9rem; }
+.hero { display: flex; gap: 18px; align-items: center; margin-bottom: 20px; }
+.hero img { width: 96px; height: 96px; border-radius: 22px; }
+.hero h1 { margin: 0; }
+.hero p { margin: 4px 0 0; color: var(--soft); }
+.stack > * + * { margin-top: 20px; }
+@media (max-width: 480px) { .hero img { width: 72px; height: 72px; } }
